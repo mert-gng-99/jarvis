@@ -1,0 +1,4 @@
+Collecting rapidfuzz
+  Using cached rapidfuzz-3.14.3-cp310-cp310-win_amd64.whl (1.5 MB)
+Installing collected packages: rapidfuzz
+Successfully installed rapidfuzz-3.14.3

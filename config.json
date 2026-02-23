@@ -1,0 +1,76 @@
+{
+    "wake_word": {
+        "phrase": "hey jarvis",
+        "sensitivity": 0.6,
+        "vosk_model_path": "models/vosk-model-small-en-us-0.15"
+    },
+    "clap_detection": {
+        "enabled": true,
+        "inputDevice": "fifine",
+        "thresholdBias": 500,
+        "lowcut": 50,
+        "highcut": 5000
+    },
+    "tts": {
+        "engine": "piper",
+        "voice": "en-US-GuyNeural",
+        "rate": "+0%",
+        "volume": "+0%",
+        "pitch": "-10Hz",
+        "fallback_engine": "edge-tts",
+        "pyttsx3_rate": 160,
+        "pyttsx3_volume": 1.0,
+        "piper_model": "models/jarvis-medium.onnx",
+        "piper_config": "models/jarvis-medium.onnx.json"
+    },
+    "greeting": {
+        "welcome_message": "Listening",
+        "farewell_message": "Goodbye, Sir. Have a great day.",
+        "announce_time": true,
+        "announce_todos": true
+    },
+    "apps": [
+        {
+            "name": "Chrome",
+            "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "enabled": true
+        },
+        {
+            "name": "Antigravity",
+            "path": "C:\\Users\\mertp\\AppData\\Local\\Programs\\Antigravity\\Antigravity.exe",
+            "enabled": true
+        },
+        {
+            "name": "Opencode",
+            "path": "C:/Users/mertp/AppData/Local/OpenCode/OpenCode.exe",
+            "enabled": true
+        },
+        {
+            "name": "discord",
+            "path": "C:/Users/mertp/AppData/Local/Discord/Update.exe",
+            "enabled": true
+        }
+    ],
+    "games": [
+        {
+            "name": "Valorant",
+            "path": "C:\\Riot Games\\Riot Client\\RiotClientServices.exe --launch-product=valorant --launch-patchline=live"
+        },
+        {
+            "name": "Minecraft",
+            "path": "C:\\XboxGames\\Minecraft Launcher\\Content\\Minecraft.exe"
+        },
+        {
+            "name": "craftrise",
+            "path": "C:/Users/mertp/Downloads/CraftRise.exe"
+        }
+    ],
+    "todos_file": "todos.json",
+    "logging": {
+        "log_file": "jarvis.log",
+        "level": "INFO"
+    },
+    "startup": {
+        "auto_start_with_windows": true
+    }
+}

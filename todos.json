@@ -1,0 +1,29 @@
+{
+    "todos": [
+        {
+            "id": 1,
+            "title": "Review pull requests on GitHub",
+            "done": false
+        },
+        {
+            "id": 2,
+            "title": "Update project documentation",
+            "done": false
+        },
+        {
+            "id": 3,
+            "title": "Fix login page bug",
+            "done": true
+        },
+        {
+            "id": 4,
+            "title": "Deploy new version to staging",
+            "done": false
+        },
+        {
+            "id": 5,
+            "title": "Prepare weekly report",
+            "done": false
+        }
+    ]
+}
